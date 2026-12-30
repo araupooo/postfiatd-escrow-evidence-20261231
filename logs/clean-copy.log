@@ -1,0 +1,39 @@
+pinned_commit=0085a1ff885d6a446369cf73a4430f75af22be55
+PASS fingerprint_len_32 got=32 want=32
+PASS fingerprint_hex_len_64 got=64 want=64
+PASS verify_correct_preimage got=True want=True
+PASS verify_wrong_preimage got=False want=False
+PASS verify_empty_preimage_wrong got=False want=False
+PASS verify_empty_preimage_own_fp got=True want=True
+PASS sha256_empty_known got='e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855' want='e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
+PASS sha256_abc_known got='ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad' want='ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad'
+PASS preimage_len_1_roundtrip got=True want=True
+PASS preimage_len_16_roundtrip got=True want=True
+PASS preimage_len_32_roundtrip got=True want=True
+PASS preimage_len_64_roundtrip got=True want=True
+PASS preimage_len_256_roundtrip got=True want=True
+PASS distinct_preimages_distinct_fp got=True want=True
+PASS create_ok_condition got='ok' want='ok'
+PASS create_ok_finish_after got='ok' want='ok'
+PASS create_no_condition_no_finish got='needs_condition_or_finish_after' want='needs_condition_or_finish_after'
+PASS create_zero_amount got='bad_amount' want='bad_amount'
+PASS create_negative_amount got='bad_amount' want='bad_amount'
+PASS create_cancel_equals_finish_bad got='bad_expiration' want='bad_expiration'
+PASS create_cancel_before_finish_bad got='bad_expiration' want='bad_expiration'
+PASS create_cancel_after_finish_ok got='ok' want='ok'
+PASS finish_before_finish_after got=False want=False
+PASS finish_at_finish_after got=True want=True
+PASS finish_after_finish_after got=True want=True
+PASS finish_before_cancel_after got=True want=True
+PASS finish_at_cancel_after_blocked got=False want=False
+PASS finish_wrong_condition_blocked got=False want=False
+PASS finish_condition_only_any_time got=True want=True
+PASS cancel_before_cancel_after got=False want=False
+PASS cancel_at_cancel_after got=True want=True
+PASS cancel_after_cancel_after got=True want=True
+PASS cancel_no_cancel_after_never got=False want=False
+PASS owner_count_two_escrows got=2 want=2
+PASS reserve_increment_positive_model got=True want=True
+cases=35 passed=35 failed=0
+results_sha256=1dd64940b1f484d0863634b52c304aaf97cf2ebf3fd635c6fa320503e6bce45b
+HARNESS OK
